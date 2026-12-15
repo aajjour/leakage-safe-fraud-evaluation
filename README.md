@@ -1,48 +1,23 @@
-# Leakage-Safe Temporal Evaluation of Credit-Card Fraud Detection
+# Temporal Fraud Evaluation — Reproducibility Materials
 
-This repository contains the computational and reproducibility materials accompanying the manuscript:
+## Current release: R2 (v2.0.0)
 
-**A Reproducible Computational Framework for Leakage-Safe Temporal Evaluation, Calibration, and Decision Support in Credit Card Fraud Detection**
+Companion to **A Reproducible Computational Framework for Auditing Temporal Evaluation, Calibration, and Decision Support in Credit Card Fraud Detection**.
 
-## Authors
-- Ali Al Mazari — Jadara University
-- Ahmed Bani-Mustafa — Australian University
-- Mohammad Hayel Al-Refai — Jadara University
-- Hassan Al Sukhni — Jadara University
+Authors: Ali Al Mazari; Ahmed Bani-Mustafa; Mohammad Hayel Al-Refai; Hassan Al Sukhni.
 
-## Repository contents
+The complete, verified R2 supplementary archive is [`supplementary_material/R2/Supplementary_Material_S1_R2.zip`](supplementary_material/R2/Supplementary_Material_S1_R2.zip). It contains corrected Sparkov point-in-time results, IEEE-CIS fixed-specification re-execution and capacity results, entity and label-age diagnostics, calibration comparisons, source code, verification scripts and the unchanged original evidence archive.
 
-- `code/` — analysis, calibration, temporal benchmarking, random-comparator, and OPBGB implementations.
-- `results/` — frozen derived outputs used to support the reported analyses.
-- `tables/` — manuscript-facing summary tables and reporting materials.
-- `docs/` — data-acquisition instructions, leakage-safe protocol details, method-to-output mapping, and evidence-status notes.
-- `environment/` — environment manifest and dependency lock information.
-- `execution_logs/` — verification and execution logs.
-- `supplementary_material/statistical_uncertainty/` — fold-level uncertainty and resampling materials.
-- `SHA256_MANIFEST.txt` — SHA-256 checksums for repository files.
+SHA-256: `9f0cfe6de46a3459ceb84f5b07e38397ee0789708cfad80774ab618125805071`.
 
-## Data availability
+Extract the R2 ZIP, read its README and `docs/EVIDENCE_STATUS.md` and `docs/METHOD_TO_OUTPUT_MAP.md`, and verify its internal `SHA256_MANIFEST.txt` before use. The verification scripts operate on aggregate evidence without refitting models. Third-party raw transactions, transaction-level predictions and reviewer reports are not distributed. Prospective label admissibility is not established for the empirical benchmarks; historical re-execution limitations are documented.
 
-The raw Sparkov and IEEE-CIS datasets are third-party resources and are **not redistributed** in this repository. See `docs/DATA_DOWNLOAD_INSTRUCTIONS.md` for the original data sources, expected filenames, and integrity-verification instructions.
+The enclosed manuscript source is an archival pre-deposit snapshot; the final submitted manuscript will cite the actual R2 archival DOI after it is assigned.
 
-## Reproduction workflow
+## Historical releases
 
-1. Obtain the third-party datasets using `docs/DATA_DOWNLOAD_INSTRUCTIONS.md`.
-2. Verify the expected raw-data checksums where supplied.
-3. Install the documented dependencies in `environment/`.
-4. Follow the dataset-specific `README` and `setup_and_run.sh` files under `code/`.
-5. Compare reproduced outputs with the frozen files under `results/` and `tables/`.
-6. Use `docs/METHOD_TO_OUTPUT_MAP.md` to map manuscript analyses to scripts and outputs.
-7. Verify repository integrity against `SHA256_MANIFEST.txt`.
+The existing root `code/`, `results/`, `tables/`, `docs/`, `environment/`, `execution_logs/` and historical supplementary directories retain the R1 evidence. They are not substitutes for the R2 archive. Earlier releases [v1.0.0](https://github.com/aajjour/leakage-safe-fraud-evaluation/releases/tag/v1.0.0) and [v1.0.1](https://github.com/aajjour/leakage-safe-fraud-evaluation/releases/tag/v1.0.1) remain unchanged. Original archival DOI: [10.5281/zenodo.22311831](https://doi.org/10.5281/zenodo.22311831) (R1 only).
 
-## Scope of the archive
+## Citation and integrity
 
-The repository is intended to make the evaluation workflow auditable and reproducible. It contains code, configurations, derived outputs, manifests, and verification materials, but it does not redistribute restricted or third-party raw transaction data.
-
-## Citation
-
-Cite the archived release using Zenodo DOI: https://doi.org/10.5281/zenodo.22311831.
-
-## Repository version
-
-Release v1.0.1, permanently archived on Zenodo under DOI 10.5281/zenodo.22311831; prepared for the revised Array submission, September 2026.
+Cite the version-specific R2 DOI when available from Zenodo, or the fixed [v2.0.0 GitHub release](https://github.com/aajjour/leakage-safe-fraud-evaluation/releases/tag/v2.0.0). Do not cite the R1 DOI as the R2 archive. The root SHA-256 manifest covers tracked repository files other than the manifest itself.
